@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="main.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+/>
+<style>
+    body{
+        background-image: url(bg-texture.png);
+    }
+</style>
+</head>
+<body>
+    <nav>
+        <div class="container nav__container">
+            <a href="index.html"><h4>EGATOR</h4></a>
+            <ul class="nav__menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="course.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>  
+            <button id="open-menu-btn"><i class="fa-solid fa-bars"></i></button>
+            <button id="close-menu-btn"><i class="fa-solid fa-xmark"></i></button>
+
+        </div>
+    </nav>
+    
+    <header>
+        <div class="container header__container">
+            <div class="header__left">
+                <h1>Grow your skills to advance your career path</h1>
+                <p>“A place where learning begins and futures are built.”</p>
+                <a href="course.html" class="btn btn-primary"><b>Get Started</b></a>
+            </div>
+            <div class="header__right">
+                <div class="header__right-image">
+                    <img src="header.svg" alt="">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="categories">
+        <div class="container categories__container">
+            <div class="categories__left">
+                <h1>Categories</h1>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste officiis odio velit alias quos harum fugit culpa modi accusamus blanditiis. Deserunt, quo officiis sint mollitia dolorum eum! Libero, voluptatibus rerum?
+                </p>
+                <a href="#" class="btn"><b>Learn More</b></a>
+
+            </div>
+            <div class="categories__right">
+             <article class="category">
+                <span class="categry__icon"><i class="fa-brands fa-bitcoin"></i></span>
+                <h5>BLOCKCHAIN</h5>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum, necessitatibus.</p>
+             </article>
+
+            <article class="category">
+                <span class="categry__icon"><i class="fa-solid fa-palette"></i></span>
+                <h5>GRAPHIC DESIGN</h5>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum, necessitatibus.</p>
+             </article>
+
+                          <article class="category">
+                <span class="categry__icon"><i class="fa-solid fa-dollar-sign"></i></span>
+                <h5>FINANCE</h5>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum, necessitatibus.</p>
+             </article>
+
+                          <article class="category">
+                <span class="categry__icon"><i class="fa-solid fa-arrows-spin"></i></span>
+                <h5>MARKETING</h5>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum, necessitatibus.</p>
+             </article>
+
+                          <article class="category">
+                <span class="categry__icon"><i class="fa-solid fa-music"></i></span>
+                <h5>MUSIC</h5>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum, necessitatibus.</p>
+             </article>
+
+                          <article class="category">
+                <span class="categry__icon"><i class="fa-solid fa-briefcase"></i></span>
+                <h5>BUSINESS</h5>
+                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum, necessitatibus.</p>
+             </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="courses">
+        <h2><b>Our Popular Courses</b></h2>
+        <div class="container courses__container">
+            <article class="course">
+                <div class="course__image">
+                    <img src="course1.jpg" alt="">
+                </div>
+                <div class="course__info">
+                <h4>Responsive Social Media Website Design</h4>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque sit, vel fuga eum placeat enim vitae.
+                </p>
+                <a href="course.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </article>
+
+
+            <article class="course">
+                <div class="course__image">
+                    <img src="course2.jpg" alt="">
+                </div>
+                <div class="course__info">
+                <h4>Responsive SmartHome Website Design</h4>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque sit, vel fuga eum placeat enim vitae.
+                </p>
+                <a href="course.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </article>
+
+
+            <article class="course">
+                <div class="course__image">
+                    <img src="course3.jpg" alt="">
+                </div>
+                <div class="course__info">
+                <h4>Responsive Admin Dashboard UI Design</h4>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque sit, vel fuga eum placeat enim vitae.
+                </p>
+                <a href="course.html" class="btn btn-primary">Learn More</a>
+                </div>
+            </article>
+        </div>
+    </section>
+<section class="faqs">
+    <h2>Frequently Asked Questions</h2>
+    <div class="container faqs__container">
+        <article class="faq">
+            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+            <div class="question__answer">
+                <h4>How does the school communicate with parents?</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis porro error sapiente est atque officiis labore molestiae vero alias delectus, vel autem totam et? Perferendis perspiciatis odio cum aspernatur laboriosam.</p>
+            </div>
+        </article>
+
+        <article class="faq">
+            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+            <div class="question__answer">
+                <h4>How does the school communicate with parents?</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis porro error sapiente est atque officiis labore molestiae vero alias delectus, vel autem totam et? Perferendis perspiciatis odio cum aspernatur laboriosam.</p>
+            </div>
+        </article>
+
+        <article class="faq">
+            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+            <div class="question__answer">
+                <h4>What are the school hours and academic calendar?</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis porro error sapiente est atque officiis labore molestiae vero alias delectus, vel autem totam et? Perferendis perspiciatis odio cum aspernatur laboriosam.</p>
+            </div>
+        </article>
+
+        <article class="faq">
+            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+            <div class="question__answer">
+                <h4>What grades or age groups does the school serve?</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis porro error sapiente est atque officiis labore molestiae vero alias delectus, vel autem totam et? Perferendis perspiciatis odio cum aspernatur laboriosam.</p>
+            </div>
+        </article>
+
+        <article class="faq">
+            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+            <div class="question__answer">
+                <h4>What facilities does the school offer?</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis porro error sapiente est atque officiis labore molestiae vero alias delectus, vel autem totam et? Perferendis perspiciatis odio cum aspernatur laboriosam.</p>
+            </div>
+        </article>
+
+        <article class="faq">
+            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+            <div class="question__answer">
+                <h4>Does the school provide transportation?</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis porro error sapiente est atque officiis labore molestiae vero alias delectus, vel autem totam et? Perferendis perspiciatis odio cum aspernatur laboriosam.</p>
+            </div>
+        </article>
+
+        <article class="faq">
+            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+            <div class="question__answer">
+                <h4>What are the fees and payment options?</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis porro error sapiente est atque officiis labore molestiae vero alias delectus, vel autem totam et? Perferendis perspiciatis odio cum aspernatur laboriosam.</p>
+            </div>
+        </article>
+
+        <article class="faq">
+            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+            <div class="question__answer">
+                <h4>What are the school timings and academic calendar</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis porro error sapiente est atque officiis labore molestiae vero alias delectus, vel autem totam et? Perferendis perspiciatis odio cum aspernatur laboriosam.</p>
+            </div>
+        </article>
+
+        <article class="faq">
+            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+            <div class="question__answer">
+                <h4>What curriculum does the school follow?</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis porro error sapiente est atque officiis labore molestiae vero alias delectus, vel autem totam et? Perferendis perspiciatis odio cum aspernatur laboriosam.</p>
+            </div>
+        </article>
+
+        <article class="faq">
+            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+            <div class="question__answer">
+                <h4>What is the school’s admission process and timeline?</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis porro error sapiente est atque officiis labore molestiae vero alias delectus, vel autem totam et? Perferendis perspiciatis odio cum aspernatur laboriosam.</p>
+            </div>
+        </article>
+         
+    </div>
+</section>
+
+<section class="container testimonials__Container mySwiper">
+    <h2>Student's Testimonials</h2>
+    <div class="swiper-wrapper">
+        <article class="testimonial swiper-slide">
+            <div class="avatar">
+                <img src="avatar1.jpg">
+            </div>
+            <div class="testimonial__info">
+                <h5>Andria Chian</h5>
+                <small>Web Developer</small>
+            </div>
+            <div class="testimonial__body">
+                <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vel reprehenderit dolorem sit velit omnis. Sequi quae, hic incidunt delectus molestias aspernatur ad cum at soluta rem quasi, doloremque est ex.
+                </p>
+
+            </div>
+        </article>
+        <article class="testimonial swiper-slide">
+            <div class="avatar">
+                <img src="avatar2.jpg">
+            </div>
+            <div class="testimonial__info">
+                <h5>Ernest Archer</h5>
+                <small>Web Developer</small>
+            </div>
+            <div class="testimonial__body">
+                <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vel reprehenderit dolorem sit velit omnis. Sequi quae, hic incidunt delectus molestias aspernatur ad cum at soluta rem quasi, doloremque est ex.
+                </p>
+
+            </div>
+        </article>
+        <article class="testimonial swiper-slide">
+            <div class="avatar">
+                <img src="avatar3.jpg">
+            </div>
+            <div class="testimonial__info">
+                <h5>Edem Quist</h5>
+                <small>Student</small>
+            </div>
+            <div class="testimonial__body">
+                <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vel reprehenderit dolorem sit velit omnis. Sequi quae, hic incidunt delectus molestias aspernatur ad cum at soluta rem quasi, doloremque est ex.
+                </p>
+                
+            </div>
+        </article>
+        <article class="testimonial swiper-slide">
+            <div class="avatar">
+                <img src="avatar4.jpg">
+            </div>
+            <div class="testimonial__info">
+                <h5>Hijaba Bintu</h5>
+                <small>Student</small>
+            </div>
+            <div class="testimonial__body">
+                <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vel reprehenderit dolorem sit velit omnis. Sequi quae, hic incidunt delectus molestias aspernatur ad cum at soluta rem quasi, doloremque est ex.
+                </p>
+                
+            </div>
+        </article>
+        <article class="testimonial swiper-slide">
+            <div class="avatar">
+                <img src="avatar5.jpg">
+            </div>
+            <div class="testimonial__info">
+                <h5>Christy Rose</h5>
+                <small>Student</small>
+            </div>
+            <div class="testimonial__body">
+                <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vel reprehenderit dolorem sit velit omnis. Sequi quae, hic incidunt delectus molestias aspernatur ad cum at soluta rem quasi, doloremque est ex.
+                </p>
+                
+            </div>
+        </article>
+    </div>
+        <div class="swiper-pagination"></div>
+
+</section>
+
+<footer>
+     <div class="container footer__Container">
+        <div class="footer__1">
+            <a href="index.html" class="footer__logo"><h4>EGATOR</h4></a>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloremque, debitis?</p>
+        </div>
+        <div class="footer__2">
+            <h4>Permalinks</h4>
+            <ul class="permalinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="course.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+<div class="footer__3">
+            <h4>Privacy</h4>
+            <ul class="privacy">
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Terms and Conditions</a></li>
+                <li><a href="#">Refund Policy</a></li>
+            </ul>
+        </div>
+        <div class="footer__4">
+            <h4>Contact Us</h4>
+            <div>
+                <p>+01 234 567 8910</p>
+                <p>shaa376@gmail.com</p>
+            </div>
+
+            <ul class="footer__socials">
+                <li>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                </li>
+                <li>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </li>
+                <li>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </li>
+            </ul>
+        </div>
+
+     </div>
+     <div class="footer__copyright">
+    <small>Copyright &copy; EGATOR YouTube Tutorials</small>
+</div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 1,
+      spaceBetween: 30,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      breakpoints: {
+        600: {
+            slidesPerView: 2,
+        }
+      }
+    });
+    </script>
+</body>
+</html>
